@@ -1,8 +1,8 @@
 {
-  "version": "2.1.3",
-  "size": 38259868,
-  "sha256": "16e2d5a2e477c0a732dd2418e71adf72e33bc09513f8a237947432dedf13d61f",
-  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.1.3/KaigeBaoxiao.exe",
-  "notes": "修复：升级过程不显示命令行窗口；升级后自动重启；单实例防重复打开",
+  "version": "2.2.0",
+  "size": 38262339,
+  "sha256": "80aa56c3582c43700120d15c55ceafc20c56980ce65d7e58d39a509ae91b0463",
+  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.2.0/KaigeBaoxiao.exe",
+  "notes": "每页最多9格；拖拽留空不回流；预览可缩放",
   "page": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/latest"
 }
