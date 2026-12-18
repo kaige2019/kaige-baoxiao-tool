@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
-  "size": 38266447,
-  "sha256": "dc24faa27b47432479c3a32e7df0d36c20afd0c05ad1e6a86f7e709008159ac2",
-  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.5.0/KaigeBaoxiao.exe",
-  "notes": "新增文件名搜索；图片右键可此位置留空",
+  "version": "2.5.1",
+  "size": 38266832,
+  "sha256": "0012faf5c3603199a69ed82365fd400031b516a675b9e65d6c9a9f9a0659017d",
+  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.5.1/KaigeBaoxiao.exe",
+  "notes": "打印更清晰(300DPI)+格子过窄提醒；右键改为插入空白/删除顺移",
   "page": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/latest"
 }
