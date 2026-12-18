@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
-  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.0.0/KaigeBaoxiao.exe",
-  "size": 38255882,
-  "sha256": "ac8789b339582432e3e98fbbaf92fb13768b8a4a06b4f86defa26c53ea853120",
-  "notes": "v2.0.0：新增 PDF 批量打印（可预览、发票 240×140 专用尺寸）；每行 1-8 张自定义排版；品牌升级为「凯哥报销小工具」并加 logo；支持 GitHub 在线升级。",
+  "version": "2.0.1",
+  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.0.1/KaigeBaoxiao.exe",
+  "size": 38256734,
+  "sha256": "d316106fd042bbc01d092601419c355b61e8eba13d1280561a076bb2007f7b4b",
+  "notes": "v2.0.1：PDF 批量打印（含发票 240×140 专用尺寸、可预览）、每行 1-8 张自定义排版、拖拽排序、logo 与品牌名、GitHub 在线升级。",
   "page": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/latest"
 }

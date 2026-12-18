@@ -49,12 +49,14 @@ def _log(msg):
         pass
 
 APP_NAME = "凯哥报销小工具"
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 
 GITHUB_OWNER = "kaige2019"
 GITHUB_REPO = "kaige-baoxiao-tool"
 REPO_URL = "https://github.com/%s/%s" % (GITHUB_OWNER, GITHUB_REPO)
-DEFAULT_UPDATE_URL = ("https://raw.githubusercontent.com/%s/%s/main/version.json"
+# 国内 raw.githubusercontent 常被拦截，改用 GitHub Contents API（实测可达），
+# 返回的是 base64 包装，fetch_json 会自动还原
+DEFAULT_UPDATE_URL = ("https://api.github.com/repos/%s/%s/contents/version.json"
                       % (GITHUB_OWNER, GITHUB_REPO))
 
 IMG_EXT = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".avif",
@@ -138,7 +140,7 @@ PRINT_CACHE = {}
 
 
 class _Handler(http.server.BaseHTTPRequestHandler):
-    protocol_version = "HTTP/1.1"
+    protocol_VERSION = "2.0.1"
 
     def log_message(self, *args):
         pass
@@ -446,9 +448,16 @@ def vkey(v):
 
 def fetch_json(url, timeout=8):
     req = urllib.request.Request(url, headers={"User-Agent": "KaigeBaoxiao/%s" % VERSION,
-                                               "Cache-Control": "no-cache"})
+                                               "Cache-Control": "no-cache",
+                                               "Accept": "application/vnd.github+json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode("utf-8", "replace"))
+        data = json.loads(r.read().decode("utf-8", "replace"))
+    # GitHub Contents API 返回的是 {content: base64}，这里还原成清单本身
+    if isinstance(data, dict) and data.get("encoding") == "base64" and data.get("content"):
+        import base64
+
+        data = json.loads(base64.b64decode(data["content"]).decode("utf-8", "replace"))
+    return data
 
 
 def swap_bat_text(new_exe: Path, target: Path) -> str:
