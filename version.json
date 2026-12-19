@@ -1,8 +1,8 @@
 {
-  "version": "2.5.1",
-  "size": 38266832,
-  "sha256": "0012faf5c3603199a69ed82365fd400031b516a675b9e65d6c9a9f9a0659017d",
-  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.5.1/KaigeBaoxiao.exe",
-  "notes": "打印更清晰(300DPI)+格子过窄提醒；右键改为插入空白/删除顺移",
+  "version": "2.6.0",
+  "size": 39357297,
+  "sha256": "c327f2627d6aa27f71352dd3a483c6032ca158173c7e1694dead7cbf9732a975",
+  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.6.0/KaigeBaoxiao.exe",
+  "notes": "新增导出PDF：按纸张真实尺寸300DPI本地合成，打印100%即与预览一致，无白边不缩放",
   "page": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/latest"
 }
