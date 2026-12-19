@@ -1,8 +1,8 @@
 {
-  "version": "2.6.1",
-  "size": 39359570,
-  "sha256": "e76ebe9d4e500f6dfa055f4a411e7e43146de304e3f2626e275d14303b65d813",
-  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.6.1/KaigeBaoxiao.exe",
-  "notes": "修复升级后 Failed to load Python DLL：解包与运行目录迁到 LOCALAPPDATA，升级增加校验/探活/重试",
+  "version": "2.6.2",
+  "size": 39359465,
+  "sha256": "e213dd661a9f119ae2936e985363331f967844f15edca1c08ee581dc37ada573",
+  "url": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/download/v2.6.2/KaigeBaoxiao.exe",
+  "notes": "侧栏显示每张实际打印尺寸，比例不匹配时提示并支持一键按内容比例适配",
   "page": "https://github.com/kaige2019/kaige-baoxiao-tool/releases/latest"
 }
